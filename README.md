@@ -8,12 +8,12 @@ I'm passionate about technology, problem-solving, and understanding how intellig
 
 ### About Me
 
-- 🎓 Pursuing Computer Engineering at VIT Pune.
-- 💻 Interested in software development, artificial intelligence, and data science.
-- 🔍 Exploring cybersecurity, machine learning, computer vision, and natural language processing.
-- 🧠 Interested in understanding how technologies work beyond their basic implementation.
-- 🛠️ Enjoy building practical solutions and experimenting with emerging technologies.
-- 📚 Continuously learning and expanding my technical knowledge.
+-  Pursuing Computer Engineering at VIT Pune.
+-  Interested in software development, artificial intelligence, and data science.
+-  Exploring cybersecurity, machine learning, computer vision, and natural language processing.
+-  Interested in understanding how technologies work beyond their basic implementation.
+-  Enjoy building practical solutions and experimenting with emerging technologies.
+-  Continuously learning and expanding my technical knowledge.
 
 ### Areas of Interest
 
