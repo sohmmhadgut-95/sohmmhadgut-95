@@ -1,4 +1,4 @@
-# Hi, I'm Soham Mhadgut 👋
+# Hi, I'm Soham Mhadgut 
 
 ### Computer Engineering Student | Data Science | AI & Machine Learning
 
