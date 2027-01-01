@@ -1,61 +1,67 @@
-# Hi, I'm Soham Mhadgut 
+# Hi, I'm Soham Sitaram Mhadgut 👋
 
-### Computer Engineering Student | Data Science | AI & Machine Learning
+### CSE (Data Science) Student | AI & Machine Learning Enthusiast
 
-I'm a Computer Engineering student at **Vishwakarma Institute of Technology (VIT), Pune**, pursuing my interests in Data Science and software development.
+I'm a 20-year-old Computer Science and Engineering (Data Science) student at **Vishwakarma Institute of Technology (VIT), Pune**, batch of 2025–2029. I enjoy building practical solutions to real-world problems and understanding how technologies work beneath the surface.
 
-I'm passionate about technology, problem-solving, and understanding how intelligent systems can be developed to address real-world challenges. I enjoy exploring new technologies, experimenting with different approaches, and continuously improving my technical skills.
+---
 
-### About Me
+## 🚀 About Me
 
--  Pursuing Computer Engineering at VIT Pune.
--  Interested in software development, artificial intelligence, and data science.
--  Exploring cybersecurity, machine learning, computer vision, and natural language processing.
--  Interested in understanding how technologies work beyond their basic implementation.
--  Enjoy building practical solutions and experimenting with emerging technologies.
--  Continuously learning and expanding my technical knowledge.
+- 🎓 Pursuing B.Tech in CSE (Data Science) at VIT Pune
+- 🤖 Interested in artificial intelligence, data science, and software development
+- 🛠️ Enjoy learning through experimentation and hands-on projects
+- 🤝 Open to collaborating and exchanging ideas with fellow developers
 
-### Areas of Interest
+## 🎯 Areas of Interest
 
-- Artificial Intelligence & Machine Learning
-- Data Science & Predictive Analytics
-- Cybersecurity
-- Computer Vision
-- Natural Language Processing (NLP)
-- Software Engineering & Application Development
+- Artificial Intelligence and Machine Learning
+- Data Science and Predictive Analytics
+- Computer Vision and Natural Language Processing (NLP)
+- Cybersecurity and Application Security
+- Software Engineering and Application Development
 
-### Technical Skills
+## 💻 Technical Skills
 
-**Programming Languages**
+**Languages**
 
-Python · C · C++ · JavaScript · HTML · CSS
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
-**Frameworks & Libraries**
+**Frameworks and Libraries**
 
-Flask · TensorFlow · OpenCV · Scikit-learn · Bootstrap · Streamlit
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-**Tools & Technologies**
+**Tools and Platforms**
 
-Git · GitHub · VS Code · Jupyter Notebook · MySQL · Linux · macOS
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-### Currently Exploring
+## 🌱 Currently Exploring
 
-- Advanced Machine Learning and Deep Learning
+- Advanced machine learning and deep learning
 - AI-powered applications and intelligent systems
-- Cybersecurity and application security
 - Practical applications of NLP and Large Language Models (LLMs)
 - Building scalable and maintainable software
 
-### Beyond Coding
+## 📫 Connect With Me
 
-I believe in continuous learning, exploring different areas of technology, and developing solutions through experimentation and practical implementation.
-
-I'm always interested in learning from the developer community, exchanging ideas, and collaborating with people who share similar interests.
-
-### Connect With Me
-
-- **GitHub:** [@sohmmhadgut-95](https://github.com/sohmmhadgut-95)
-- **LinkedIn:** [Soham Mhadgut](https://www.linkedin.com/in/soham-mhadgut-41199b383/)
+[![GitHub](https://img.shields.io/badge/GitHub-sohmmhadgut--95-181717?style=for-the-badge&logo=github)](https://github.com/sohmmhadgut-95)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soham_Mhadgut-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/soham-mhadgut-41199b383/)
 
 ---
 
