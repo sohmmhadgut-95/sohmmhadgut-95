@@ -78,9 +78,13 @@ I like to understand how a technology works beyond its basic implementation, whe
 
 I'm always glad to exchange ideas, learn from other developers, and work with people who share similar interests.
 
-[![GitHub](https://img.shields.io/badge/GitHub-sohmmhadgut--95-181717?style=for-the-badge&logo=github)](https://github.com/sohmmhadgut-95)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soham_Mhadgut-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/soham-mhadgut-41199b383/)
+## Connect With Me
 
+I'm always glad to exchange ideas, learn from other developers, and work with people who share similar interests.
+
+[![GitHub](https://img.shields.io/badge/GitHub-sohmmhadgut--95-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sohmmhadgut-95)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Soham_Mhadgut-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/soham-mhadgut-41199b383/)
+[![Instagram](https://img.shields.io/badge/Instagram-sohmmhadgut.dmg-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sohmmhadgut.dmg/)
 ---
 
 <p align="center"><i>Curious enough to take it apart. Patient enough to build it better.</i></p>
